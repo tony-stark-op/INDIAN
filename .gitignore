@@ -1,0 +1,39 @@
+# ─── Python / Backend ───
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database (auto-created on app startup)
+backend/journal.db
+
+# ─── Node / Frontend ───
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# ─── IDE / OS ───
+.DS_Store
+*.pem
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─── Environment ───
+.env
+.env.*
+!.env.example
+
+# ─── Debug logs ───
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ─── TypeScript ───
+*.tsbuildinfo
+next-env.d.ts
